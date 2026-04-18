@@ -1,0 +1,26 @@
+{
+  "srividhya": {
+    "username": "srividhya",
+    "email": "srividyavidya022@gmail.com",
+    "password": "94a7ddb49bf0beceb7b4335a58b192d1367b5cddf89ddcdb0f9e86fcf931597e",
+    "token": "55ebb9bbe19def89ebaedae395e62ee4a8662e7d5536072b158e9f5eda2c92d2",
+    "created_at": "2026-04-04T10:55:19.371383",
+    "scores": {}
+  },
+  "Spoorthi V": {
+    "username": "Spoorthi V",
+    "email": "spurthiv33@gmail.com",
+    "password": "c0b5eb1589afd8ded8482dc9088eed864ceac3d4feb6bf8cb97d43f35103eaee",
+    "token": "699ec1a55c85f086b77fe7bc890774b89db403f6c224a1fe79077c5722a33c5c",
+    "created_at": "2026-04-06T09:09:51.626135",
+    "scores": {}
+  },
+  "sri": {
+    "username": "sri",
+    "email": "vidhya@gmail.com",
+    "password": "a793921c598bcec753c4a4c52b29b206ae00d93230ab96f818015787c76696a0",
+    "token": "b67a480464d99b0fa17361fd83fac20352e28baae3c8e0c393ce3b29902f953d",
+    "created_at": "2026-04-16T09:45:48.081406",
+    "scores": {}
+  }
+}

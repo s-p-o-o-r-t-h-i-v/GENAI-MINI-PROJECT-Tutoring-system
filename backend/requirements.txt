@@ -1,0 +1,13 @@
+fastapi
+uvicorn[standard]
+python-dotenv
+langchain
+langchain-community
+langchain-openai
+chromadb
+sentence-transformers
+pypdf
+openai
+pydantic
+httpx
+deep-translator

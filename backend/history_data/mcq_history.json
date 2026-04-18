@@ -1,0 +1,57 @@
+{
+  "srividhya": {
+    "cloud_computing": [
+      {
+        "question": "What is a key characteristic of object storage in cloud storage that contributes to its resilience?",
+        "options": {
+          "A": "Centralized data management",
+          "B": "Highly distributed architecture",
+          "C": "Limited scalability",
+          "D": "No support for HTTP access"
+        },
+        "answer": "B",
+        "explanation": "Object storage is highly distributed, which means that data is spread across multiple servers or nodes, making it more resilient to failures or outages.",
+        "selected": "C",
+        "correct": false,
+        "difficulty": "medium",
+        "topic": "cloud storage"
+      }
+    ],
+    "dbms": [
+      {
+        "question": "What is the primary purpose of normalization in a database?",
+        "options": {
+          "A": "To reduce data redundancy and improve data integrity",
+          "B": "To increase data storage capacity",
+          "C": "To improve database security",
+          "D": "To enhance database performance"
+        },
+        "answer": "A",
+        "explanation": "Normalization is the process of organizing data in a database to minimize data redundancy and dependency, which helps to improve data integrity and reduce errors.",
+        "selected": "A",
+        "correct": true,
+        "difficulty": "medium",
+        "topic": "database"
+      }
+    ]
+  },
+  "Spoorthi V": {
+    "dbms": [
+      {
+        "question": "What is the primary purpose of organizing data in a database?",
+        "options": {
+          "A": "To reduce data storage costs",
+          "B": "To provide a logically coherent collection of data for applications or systems",
+          "C": "To increase data complexity",
+          "D": "To randomize data assortment"
+        },
+        "answer": "B",
+        "explanation": "A database is organized to provide a logically coherent collection of data, meaning it is structured with inherent meaning, making it easier for applications or systems to interact with and retrieve the data.",
+        "selected": "D",
+        "correct": false,
+        "difficulty": "medium",
+        "topic": "database"
+      }
+    ]
+  }
+}
